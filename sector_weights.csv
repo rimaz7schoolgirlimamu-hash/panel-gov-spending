@@ -1,0 +1,11 @@
+sector_id,sector,gov_share,pre_corr,pre_n
+A,"Agriculture, forestry and fishing",-0.0953,-0.569,20
+C,Manufacturing,0.0328,0.118,20
+D,"Electricity, gas, steam and air conditioning supply",0.1173,0.399,20
+F,Construction,0.1195,0.378,20
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,0.0957,0.34,20
+H,Transportation and storage,0.0869,0.325,20
+K,Financial and insurance activities,-0.024,-0.093,20
+L,Real estate activities,0.0343,0.123,20
+N,Administrative and support service activities,0.1469,0.542,20
+S,Other service activities,0.0904,0.164,20
